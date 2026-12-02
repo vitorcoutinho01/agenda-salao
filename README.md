@@ -2,11 +2,14 @@
 
 Sistema web de agendamento para salões: a cliente escolhe os serviços, o profissional, o dia e o horário livre, e o pedido chega pronto no WhatsApp do salão. O salão tem um painel com senha para controlar a agenda, os bloqueios, os serviços e os preços.
 
-🔗 **Demonstração:** [agendamento.anvoraai.com](https://agendamento.anvoraai.com)
+🔗 **Demonstração completa:**
+- **Site do salão:** [salao.anvoraai.com](https://salao.anvoraai.com), a página de apresentação com serviços, fotos e localização. Todos os botões "Agendar" levam para a agenda.
+- **Agenda online:** [agendamento.anvoraai.com](https://agendamento.anvoraai.com), onde a cliente escolhe serviço, profissional, dia e horário.
 
 <p>
-  <img src="docs/salao-home.png" width="49%" alt="Página do salão">
-  <img src="docs/salao-horarios.png" width="49%" alt="Escolha de data e horário">
+  <img src="docs/salao-site.png" width="32%" alt="Site do salão">
+  <img src="docs/salao-home.png" width="32%" alt="Página de agendamento">
+  <img src="docs/salao-horarios.png" width="32%" alt="Escolha de data e horário">
 </p>
 
 ## O que o sistema faz
